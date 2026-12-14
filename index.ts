@@ -5,7 +5,7 @@
 // Example:
 // Input: a = 5, b = 10Output: a = 10, b = 
 
-
+//  problem 01
 function swaps(a: number, b: number): [number, number] {
     return [b, a]
 }
